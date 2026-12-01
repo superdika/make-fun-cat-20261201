@@ -15,7 +15,7 @@ Deadline: 2026-12-01 12:10 UTC (20:10 SGT). Result due: 2026-12-23 16:10 UTC.
 python3 main.py
 ```
 
-`main.py` (Python standard library only, no network) copies `entry.png` to `/output/entry.png`. The image is 1024x1024, 198,578 bytes (under the 1 MiB cap); it is JPEG bytes under the name `entry.png`, which the gate allows. Running it twice writes byte-identical output.
+`main.py` (Python standard library only, no network) copies `entry.png` to `/output/entry.png` (or to `$MAKEFUN_OUTPUT_DIR/entry.png` when that is set), then checks the written file against the gate limits and the source bytes and reports the result. The image is 1024x1024, 198,578 bytes (under the 1 MiB cap); it is JPEG bytes under the name `entry.png`, which the gate allows. Running it twice writes byte-identical output.
 
 ---
 
